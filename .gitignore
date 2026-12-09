@@ -1,0 +1,12 @@
+node_modules/
+dist/
+
+# Runtime state: saved blueprints and the simulator's fake account
+data/
+
+# Holds the LaunchDarkly API token
+.env
+.env.local
+
+*.log
+.DS_Store

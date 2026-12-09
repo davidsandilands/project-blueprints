@@ -1,0 +1,38 @@
+{
+  "name": "project-blueprints",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Prototype: admin-defined project blueprints and self-service project creation for LaunchDarkly",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "tsx watch --clear-screen=false src/server/index.ts",
+    "dev:sim": "BLUEPRINTS_BACKEND=simulator tsx watch --clear-screen=false src/server/index.ts",
+    "dev:op": "node scripts/with-1password.mjs tsx watch --clear-screen=false src/server/index.ts",
+    "build": "vite build",
+    "start": "NODE_ENV=production tsx src/server/index.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@launchpad-ui/components": "^0.25.0",
+    "@launchpad-ui/icons": "^0.26.7",
+    "@launchpad-ui/tokens": "^0.19.0",
+    "express": "^5.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
+  }
+}
