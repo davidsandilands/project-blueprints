@@ -89,7 +89,7 @@ It does not lock anything down. A person with enough access can still create a p
 
 **By Demo Day**
 
-The prototype, which is built. A recorded demo of two to three minutes. The write-up and code at https://github.com/davidsandilands/project-blueprints, which is a private repository, so ask me for access.
+The prototype, which is built. A recorded demo of two to three minutes. The write-up and code at https://github.com/davidsandilands/project-blueprints.
 
 **Next steps / where help is needed**
 

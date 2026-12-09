@@ -2,6 +2,8 @@
 
 A working prototype of a simpler way to set up LaunchDarkly projects, built for Moonshots XXIV, LaunchDarkly's hackathon, in December 2026.
 
+**This is a hackathon prototype, not a supported LaunchDarkly product. It is example code and is not meant for production use.**
+
 A platform admin defines a small number of **blueprints**: standard project types, each with its environments, roles and teams. Everyone else creates projects by choosing a blueprint and typing a name. The blueprint decides everything else.
 
 The idea is inspired by release plans: define the standard once, apply it at the moment someone acts, and show whether things still follow it.
@@ -170,3 +172,7 @@ The starter blueprints are in [src/shared/seed.ts](src/shared/seed.ts).
 | `npm start` | Serves the production build. Run `npm run build` first. |
 
 Settings are read from the environment or from `.env`. [.env.example](.env.example) lists them all.
+
+## License
+
+Apache 2.0. See [LICENSE](LICENSE).
